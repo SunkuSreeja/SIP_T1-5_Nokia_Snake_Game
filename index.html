@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nokia Snake X</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT PANEL -->
+  <div class="side-panel left-panel">
+
+    <h2>MODES</h2>
+
+    <button class="mode-btn active" data-mode="classic">
+      CLASSIC
+    </button>
+
+    <button class="mode-btn" data-mode="holo">
+      HOLOGRAM
+    </button>
+
+    <button class="mode-btn" data-mode="speed">
+      SPEED-X
+    </button>
+
+  </div>
+
+  <!-- CENTER -->
+  <div class="center-area">
+
+    <div class="phone">
+
+      <div class="speaker"></div>
+
+      <div class="screen" id="screen">
+
+        <canvas id="game" width="320" height="320"></canvas>
+
+        <div class="overlay" id="overlay">
+          <h1>SNAKE X</h1>
+          <p>Press Start</p>
+        </div>
+
+      </div>
+
+      <div class="controls">
+
+        <button id="up">▲</button>
+
+        <div class="middle">
+          <button id="left">◀</button>
+
+          <button id="start">START</button>
+
+          <button id="right">▶</button>
+        </div>
+
+        <button id="down">▼</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="side-panel right-panel">
+
+    <h2>STATS</h2>
+
+    <div class="stat">
+      Score
+      <span id="score">0</span>
+    </div>
+
+    <div class="stat">
+      High Score
+      <span id="high">0</span>
+    </div>
+
+    <div class="stat">
+      Speed
+      <span id="speedText">Normal</span>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
